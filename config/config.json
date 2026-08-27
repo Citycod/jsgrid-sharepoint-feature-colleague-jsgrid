@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "js-grid-crud-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/jsGridCrud/JsGridCrudWebPart.js",
+          "manifest": "./src/webparts/jsGridCrud/JsGridCrudWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "JsGridCrudWebPartStrings": "lib/webparts/jsGridCrud/loc/{locale}.js"
+  }
+}

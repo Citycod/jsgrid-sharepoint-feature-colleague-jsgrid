@@ -1,0 +1,466 @@
+.gridContainer {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.gridContainer :global(.jsgrid) {
+  width: 100%;
+  min-width: 1400px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+}
+
+.gridContainer :global(.jsgrid-table) {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.gridContainer :global(.jsgrid-header-row > .jsgrid-header-cell) {
+  font-weight: 600;
+  padding: 10px 8px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.gridContainer :global(.jsgrid-row > .jsgrid-cell),
+.gridContainer :global(.jsgrid-alt-row > .jsgrid-cell) {
+  padding: 9px 8px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.gridContainer :global(.jsgrid-filter-row > .jsgrid-cell) {
+  padding: 6px;
+}
+
+.gridContainer :global(.jsgrid-filter-row input),
+.gridContainer :global(.jsgrid-filter-row select) {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 32px;
+  padding: 5px 7px;
+  border: 1px solid #c8c8c8;
+  border-radius: 2px;
+}
+
+.gridContainer :global(.jsgrid-grid-header) {
+  overflow-x: hidden;
+}
+
+.gridContainer :global(.jsgrid-grid-body) {
+  overflow-x: auto;
+}
+
+.gridContainer :global(.jsgrid-pager-container) {
+  padding: 12px 0;
+}
+
+.gridContainer :global(.jsgrid-pager) {
+  font-size: 14px;
+}
+
+.gridContainer :global(.jsgrid-pager a) {
+  margin-right: 5px;
+}
+
+.gridContainer :global(.jsgrid-pager-current-page) {
+  font-weight: 600;
+}
+
+/* -------------------------------------------------
+   Grid Header
+------------------------------------------------- */
+
+.gridContainer :global(.jsgrid-header-row > .jsgrid-header-cell) {
+  background: #0078d4;
+  color: white;
+  font-weight: 600;
+  border-color: #d9e2f3;
+  padding: 10px 8px;
+}
+
+
+/* -------------------------------------------------
+   Normal Rows
+------------------------------------------------- */
+
+.gridContainer :global(.jsgrid-row > .jsgrid-cell) {
+  background: #ffffff;
+  border-color: #e5e5e5;
+}
+
+
+/* -------------------------------------------------
+   Alternate Rows
+------------------------------------------------- */
+
+.gridContainer :global(.jsgrid-alt-row > .jsgrid-cell) {
+  background: #f5f9fc;
+  border-color: #e5e5e5;
+}
+
+
+/* -------------------------------------------------
+   Row Hover
+------------------------------------------------- */
+
+.gridContainer :global(.jsgrid-row:hover > .jsgrid-cell),
+.gridContainer :global(.jsgrid-alt-row:hover > .jsgrid-cell) {
+  background: #eaf3fb;
+}
+
+
+/* -------------------------------------------------
+   Filter Row
+------------------------------------------------- */
+
+.gridContainer :global(.jsgrid-filter-row > .jsgrid-cell) {
+  background: #f3f6f9;
+  border-color: #d9e2f3;
+  padding: 7px;
+}
+
+
+/* -------------------------------------------------
+   Filter Inputs
+------------------------------------------------- */
+
+.gridContainer :global(.jsgrid-filter-row input),
+.gridContainer :global(.jsgrid-filter-row select) {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 32px;
+
+  padding: 5px 8px;
+
+  border: 1px solid #b8c7d9;
+  border-radius: 4px;
+
+  background: white;
+  color: #323130;
+}
+
+
+.gridContainer :global(.jsgrid-filter-row input:focus),
+.gridContainer :global(.jsgrid-filter-row select:focus) {
+  outline: none;
+  border-color: #0078d4;
+  box-shadow: 0 0 0 1px #0078d4;
+}
+
+
+/* -------------------------------------------------
+   Status Badges
+------------------------------------------------- */
+
+.statusDefault,
+.statusSuccess,
+.statusDanger,
+.statusWarning,
+.statusInfo {
+  display: inline-block;
+
+  padding: 4px 10px;
+
+  border-radius: 12px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  line-height: 1.2;
+
+  white-space: nowrap;
+}
+
+
+.statusDefault {
+  background: #edebe9;
+  color: #323130;
+}
+
+
+.statusSuccess {
+  background: #dff6dd;
+  color: #107c10;
+}
+
+
+.statusDanger {
+  background: #fde7e9;
+  color: #a4262c;
+}
+
+
+.statusWarning {
+  background: #fff4ce;
+  color: #8a6d1d;
+}
+
+
+.statusInfo {
+  background: #deecf9;
+  color: #005a9e;
+}
+
+
+/* -------------------------------------------------
+   Pager
+------------------------------------------------- */
+
+.gridContainer :global(.jsgrid-pager-container) {
+  background: #f8f9fa;
+
+  border-top: 1px solid #e1e1e1;
+
+  padding: 12px 8px;
+}
+
+
+.gridContainer :global(.jsgrid-pager) {
+  font-size: 14px;
+}
+
+
+.gridContainer :global(.jsgrid-pager a) {
+  color: #0078d4;
+}
+
+
+.gridContainer :global(.jsgrid-pager-current-page) {
+  color: #323130;
+  font-weight: 700;
+}
+
+/* ============================================================
+   EXPENSE REGISTER HEADER
+   ============================================================ */
+
+   .registerHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  
+    h2 {
+      margin: 0;
+    }
+  }
+  
+  
+  /* ============================================================
+     NEW EXPENSE BUTTON
+     ============================================================ */
+  
+  .newExpenseButton {
+    border: none;
+    border-radius: 4px;
+    padding: 9px 18px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+  
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+  
+  
+  /* ============================================================
+     FORM MESSAGE
+     ============================================================ */
+  
+  .formMessage {
+    padding: 10px 14px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  
+  /* ============================================================
+     CREATE FORM
+     ============================================================ */
+  
+  .createForm {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  
+  /* ============================================================
+     FORM HEADER
+     ============================================================ */
+  
+  .formHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  
+    h3 {
+      margin: 0;
+      font-size: 20px;
+    }
+  }
+  
+  
+  /* ============================================================
+     CLOSE BUTTON
+     ============================================================ */
+  
+  .closeButton {
+    border: none;
+    background: transparent;
+    font-size: 26px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  
+  
+  /* ============================================================
+     FORM GRID
+     ============================================================ */
+  
+  .formGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  
+  
+  /* ============================================================
+     FORM FIELD
+     ============================================================ */
+  
+  .formField {
+    display: flex;
+    flex-direction: column;
+  
+    label {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+  
+    input,
+    select {
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 38px;
+      padding: 7px 10px;
+      border: 1px solid #c8c8c8;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+  
+    input:focus,
+    select:focus {
+      outline: none;
+      border-color: #0078d4;
+    }
+  }
+  
+  
+  /* ============================================================
+     FORM ACTIONS
+     ============================================================ */
+  
+  .formActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+  }
+  
+  
+  /* ============================================================
+     CANCEL BUTTON
+     ============================================================ */
+  
+  .cancelButton {
+    border: 1px solid #999;
+    background: white;
+    padding: 9px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  
+  /* ============================================================
+     SAVE BUTTON
+     ============================================================ */
+  
+  .saveButton {
+    border: none;
+    padding: 9px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+  
+    &:disabled,
+    &[disabled] {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+  
+  
+  /* ============================================================
+     RESPONSIVE FORM
+     ============================================================ */
+  
+  @media screen and (max-width: 700px) {
+  
+    .formGrid {
+      grid-template-columns: 1fr;
+    }
+  
+  }
+  .editButton {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 18px;
+    line-height: 1;
+  }
+  
+  .editButton:hover {
+    background: #e8f1fb;
+  }
+  
+  .editIcon {
+    display: inline-block;
+    font-size: 18px;
+  }
+  .actionButtons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+  }
+  
+  .deleteButton {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 18px;
+    line-height: 1;
+  }
+  
+  .deleteButton:hover {
+    background: #fdeaea;
+  }
+  
+  .deleteIcon {
+    display: inline-block;
+    font-size: 17px;
+  }

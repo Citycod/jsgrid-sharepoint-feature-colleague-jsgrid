@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "jsgrid-crud-client-side-solution",
+    "id": "2ead8b6c-7fed-4bb3-9076-5543875af851",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "jsgrid-crud description"
+      },
+      "longDescription": {
+        "default": "jsgrid-crud description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "jsgrid-crud Feature",
+        "description": "The feature that activates elements of the jsgrid-crud solution.",
+        "id": "b7e4ddab-a194-42f2-97b1-284fcaa9382f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/jsgrid-crud.sppkg"
+  }
+}
